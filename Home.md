@@ -3,4 +3,10 @@ Welcome to the dojo_rules wiki! In this wiki we'll provide you with information 
 
 Check out our [preferred rules](rules)! 
 
-https://github.com/deadlyvipers
+#dojo_rules wiki
+
+
+All members should read the rules
+
+[See where it all started](https://github.com/deadlyvipers)
+
